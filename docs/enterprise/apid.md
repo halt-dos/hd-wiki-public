@@ -54,9 +54,11 @@ New to APID? Follow the [Getting Started](./apid/getting_started.md) guide to se
 | --- | --- |
 | [**Endpoints**](./apid/endpoints/endpoints.md) | Add the hosts that receive your traffic and see their overview, inventory, vulnerabilities, changes and scan settings |
 | [**Collection**](./apid/collections/collections.md) | Manage collections, their source code repository, SBOM and dependency findings |
+| [**Repositories**](./apid/repositories.md) | Discover APIs, code findings and dependencies from source code repositories |
 | [**Sensors**](./apid/sensors.md) | Choose where APID learns about traffic from |
 | [**Incidents**](./apid/incidents.md) | Dropped and recorded rule matches, upstream errors and server health changes |
 | [**Access Logs**](./apid/access_logs.md) | Individual requests parsed from the access logs of your servers |
-| [**Reports**](./apid/reports.md) | PDF reports of completed vulnerability scans |
 | [**Suggestions**](./apid/suggestions.md) | Recommended fixes and next steps |
+| [**Reports**](./apid/reports.md) | PDF reports of completed vulnerability scans |
+| [**Tasks**](./apid/tasks.md) | Track the scans and imports that APID runs in the background |
 | [**Integration**](./apid/integration.md) | Share what APID learns with a web application firewall |
