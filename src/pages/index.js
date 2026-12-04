@@ -1,9 +1,12 @@
 import React from 'react';
 import {Redirect} from 'react-router-dom';
-import {useLatestVersion} from '@docusaurus/plugin-content-docs/client';
+import Head from '@docusaurus/Head';
 
 export default function Home() {
-  const latestVersion = useLatestVersion(undefined);
-  const introPath = !latestVersion?.path || latestVersion.path === '/' ? '/introduction' : `${latestVersion.path.replace(/\/$/, '')}/introduction`;
-  return <Redirect to={introPath} />;
+  return (
+    <>
+      <Head><meta httpEquiv="refresh" content="0; url=/introduction/" /></Head>
+      <Redirect to="/introduction" />
+    </>
+  );
 }
