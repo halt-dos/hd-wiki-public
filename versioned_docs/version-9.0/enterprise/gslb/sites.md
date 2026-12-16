@@ -22,6 +22,8 @@ The list on the left shows each site with its Site Id. The bar beside the name i
 
 ![Add a site with an HTTP monitor](/img/gslb/v9/site-add-http.png)
 
+![Remaining fields of an HTTP site](/img/gslb/v9/site-add-http-more.png)
+
 To edit a site, click its name, change the values and click **Save Changes**.
 
 To delete a site, click the delete icon beside it and confirm with **Delete**.

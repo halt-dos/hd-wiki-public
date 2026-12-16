@@ -80,7 +80,7 @@ A low TTL makes clients notice a site failure sooner, but increases the number o
 
 #### **LB Algorithm**
 
-Method used to choose among values. Shown for A, AAAA, CNAME, PTR, TXT and NS. See [Proximity](proximity.md).
+Method used to choose among values. Shown for A, AAAA, CNAME, PTR, TXT and NS.
 
 ```
     Accepted values: Least Response Time / Proximity / Round Robin / Script / None
@@ -92,7 +92,7 @@ Method used to choose among values. Shown for A, AAAA, CNAME, PTR, TXT and NS. S
 | --------- | ------- |
 | Round Robin | Values in turn |
 | Least Response Time | The value with the quickest response |
-| Proximity | The site nearest to the client, see [Proximity](proximity.md) |
+| Proximity | The site nearest to the client |
 | Script | What your Lua script returns |
 | None | No load balancing |
 

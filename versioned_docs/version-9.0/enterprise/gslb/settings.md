@@ -155,6 +155,8 @@ With prefix `64:ff9b::`, a name that has only the A record `192.0.2.33` is answe
 
 The table at the bottom of the page lists each **Port**, its **Protocol** and whether **SSL** is enabled. Use the delete icon in the **Action** column to remove a port.
 
+![Listening ports table](/img/gslb/v9/settings-ports.png)
+
 ### How to Use:
 1. Click **Add Port**.
 2. Enter the port, select the protocol and select whether SSL is enabled.
