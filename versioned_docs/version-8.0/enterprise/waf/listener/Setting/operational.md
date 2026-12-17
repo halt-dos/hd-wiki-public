@@ -74,6 +74,26 @@ This option allows user to enable access logs in the case of service type HTTP &
 ```
 
 
+##### **Enable Session Logging**
+This option allows user to enable access logs for static files in the case of service type HTTP / TCP.
+
+```
+    Accepted values: Enable / Disable
+
+    Default: Disable 
+```
+
+
+##### **Preserve Content Length**
+This option allows user to send content length header in the WAF response in the case of service type HTTP.
+
+```
+    Accepted values: Enable / Disable
+
+    Default: Disable 
+```
+
+
 ##### **Enable Static Extension Logging**
 This option allows user to specify whether to do log requests for static extension.
 
@@ -362,6 +382,16 @@ This option specify aliases means familiar name for the listener.
     Default: Blank  
 ```
      
+##### **Domain / Virtual IPs**
+
+This field specifies the fully qualified name of the website for protection. Ensure to keep it empty while adding the root domain. Listener with a specific domain name can be respectively configured for protection.
+
+```
+    Accepted values: String
+
+    Default: Blank  
+```
+
 ##### **Add Port**
 This option helps you to add HTTP/S ports for Advance Settings. Here you can be unique port either HTTP or HTTPS enabled configuration without changing backend server port.
 

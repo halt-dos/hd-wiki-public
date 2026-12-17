@@ -47,15 +47,16 @@ const config = {
       'classic',
       ({
         docs: {
-          lastVersion: 'current',
+          includeCurrentVersion: false,
+          lastVersion: '8.0',
           versions: {
-            current: {
-              label: 'v9',
-            },
             '8.0': {
               label: 'v8',
+            },
+            '9.0': {
+              label: 'v9',
               banner: 'none',
-              path: 'v8',
+              path: 'v9',
               badge: true,
             },
             '7.0': {

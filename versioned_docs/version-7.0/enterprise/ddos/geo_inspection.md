@@ -24,7 +24,7 @@ Geo Filtering is an ability to filter out request coming from different geograph
 
 ##### **Blacklisted Countries**
 
-This option allows users to select the list of countries from the drop-down list that will be permanently disallowed. The geo traffic blocking can be performed globally or per profile based. User need to check [Profile](/docs/enterprise/ddos/profile/general_settings.md) documents to configure profile based geo-blocking. 
+This option allows users to select the list of countries from the drop-down list that will be permanently disallowed. The geo traffic blocking can be performed globally or per profile based. User need to check [Profile](profile/general_settings.md) documents to configure profile based geo-blocking. 
 
 ```
     Accepted values: list of country as per ISO 3166-1 alpha-2 standard 2 letter country-code.

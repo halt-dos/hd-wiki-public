@@ -14,6 +14,7 @@ const X_WIDE_PATHS = new Set([
   '/v7/enterprise',
   '/v8/introduction',
   '/v8/enterprise',
+  '/v9/enterprise',
   '/haltdos-wiki/introduction',
   '/haltdos-wiki/enterprise',
   '/haltdos-wiki/community',
