@@ -1,23 +1,11 @@
 ---
-sidebar_position: 8
+unlisted: true
+displayed_sidebar: apid_sidebar
 ---
 
 # Reports
 
-Download the reports of your vulnerability scans.
+Generate reports where you review scan results:
 
----
-
-### Overview
-
-Reports lists the PDF reports of the vulnerability scans that completed successfully, for every endpoint of the stack. Scans are configured in the [DAST Scan](./endpoints/dast_scan.md) settings of an endpoint.
-
-![Reports](/img/apid/reports.png)
-
-### How to Use:
-
-1. Go to **Stack** > **APID** > **Reports**.
-2. Find the report by its target.
-3. Click the download icon at the end of the row.
-
-Each report shows the name of the report, the scanned target and when it was generated.
+- **Endpoint scans**. Open [Vulnerabilities > Scan runs](./endpoints/vulnerabilities.md#scan-runs) and select **Generate PDF report** on a finished run.
+- **Collection scans**. Use **Generate report** where available in [Versions](./collections/versions.md), [Bill of Material](./collections/sbom.md), or [Findings](./collections/findings.md).

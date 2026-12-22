@@ -1,71 +1,53 @@
----
-sidebar_position: 9
----
-
 # Tasks
 
-Track the scans and imports that APID runs in the background.
+Findings assigned to people, and what they have closed.
 
----
+## Overview
 
-### Overview
+A task is a finding assigned to a person with a due date. Tasks are created from a collection's [Findings](./collections/findings.md) or an endpoint's [Vulnerabilities](./endpoints/vulnerabilities.md), one task per finding. The Tasks page shows what is open, what is overdue and what each person has closed.
 
-APID does most of its work as background tasks: scanning repositories, checking dependencies, testing running APIs and importing specifications. The Tasks page lists every task with its type, target, status and timing, so you can see what is running, what is scheduled and what failed.
-
-Tasks start on demand, on a schedule, or from a CI/CD pipeline through the REST API.
-
-
-![Tasks](/img/apid/tasks.png)
-
-### How to Use:
-
-1. Go to **Stack** > **APID** > **Tasks**.
-2. Use the filters to narrow the list by task type or status.
-3. Click a task to see its details and result.
-4. To run a failed task again, click **Retry**. To stop a task that is queued or running, click **Cancel**.
-
-### Task Types
-
-| Type | Description |
+| Measure | Description |
 | --- | --- |
-| **Repository Scan** | Clones a [repository](./repositories.md) and extracts its endpoints, code findings and SBOM |
-| **SCA Scan** | Matches the components of the [SBOM](./collections/sbom.md) against known vulnerabilities |
-| **DAST Scan** | Sends test requests, with or without logging in, to a running application to confirm vulnerabilities. See [DAST Scan](./endpoints/dast_scan.md). |
-| **Pull Request Check** | Scans a pull request reported by the GitHub Action and gives it a result. See [CI/CD](./collections/settings.md#cicd). |
-| **Postman Import** | Imports a Postman collection through the Postman API or from an uploaded export |
-| **OpenAPI Import** | Imports an OpenAPI or Swagger specification |
-| **Retest** | Repeats the exact check that raised a finding to confirm that it has been fixed |
+| Open | Tasks not yet closed |
+| Overdue | Open tasks past their due date |
+| Closed | Tasks closed in the selected period |
+| Critical + High closed on time | Share of critical and high tasks closed by their due date |
+| Avg days to close | Average time from assignment to closing |
 
-### Task Status
+## How to Use
 
-| Status | Description |
-| --- | --- |
-| **Queued** | The task is waiting to start. |
-| **Running** | The task is in progress. |
-| **Completed** | The task finished successfully. Its results are shown under the collection or endpoint. |
-| **Failed** | The task could not be completed. Open it to see the reason, for example an unreachable repository or an invalid access token. |
-| **Cancelled** | The task was stopped before it finished. |
+1. Go to **Stack > APID > Tasks**.
+2. Select the **Period**, for example Last 30 days, and a person in **Assigned to**, or Everyone.
+3. Search by finding, file, package or collection, and filter by status.
+4. Click a task to see its finding, note and timeline.
 
-### Description:
+To include findings that were accepted, snoozed or suppressed, turn on **Show accepted, snoozed or suppressed**.
 
-Every task shows the following details.
+## Description
 
-##### **Target**
+### Assign To
 
-The repository, collection or endpoint the task runs against.
+Who fixes the finding. The finding moves to In progress.
 
-##### **Trigger**
+```
+Accepted values: User
+Default: Blank
+```
 
-How the task was started: **Manual**, **Scheduled** or **Pipeline**.
+### Due On
 
-##### **Started / Finished**
+The day the fix is expected.
 
-When the task started and when it finished. Running tasks show the time elapsed.
+```
+Accepted values: Date
+Default: Blank
+```
 
-##### **Result**
+### What to Do
 
-A summary of what the task found, for example the number of endpoints discovered or new findings raised.
+A note kept in the finding's history, for example "Upgrade to the fixed version".
 
-:::tip
-To be told when a scheduled scan completes or a task fails, set up email alerts from the console's notification settings.
-:::
+```
+Accepted values: String
+Default: Blank
+```

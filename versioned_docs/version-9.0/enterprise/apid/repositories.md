@@ -1,87 +1,90 @@
----
-sidebar_position: 3
----
-
 # Repositories
 
-Discover APIs and weaknesses directly from source code.
+The source code repositories available to APID.
 
----
+## Overview
 
-### Overview
+The Repositories page lists every repository visible through a connected source control account, plus any added by hand. Attach a repository to a collection to scan it.
 
-The Repositories page lists every source code repository that APID scans. A repository scan reads the code itself, so it finds APIs that exist in code but have never been called: unused, unreachable or not-yet-deployed endpoints that no traffic-based sensor can see. Together with the [Sensors](./sensors.md), it shows both what exists and what is actually used.
+A repository scan reads the code itself, so it finds APIs that exist in code but are never called: unused, unreachable or not-yet-deployed APIs that no traffic sensor can see. Together with the sensors, it shows both what exists and what is actually used.
 
-APID detects the languages and frameworks used in the repository and extracts the REST API endpoints with framework-aware parsing. More than 30 frameworks across 11 languages are supported. Repositories hosted on GitHub, GitLab and Bitbucket can be scanned.
+APID detects the languages and frameworks of the repository and extracts REST API endpoints with framework-aware parsing, for Java, JavaScript and TypeScript, Python, Go, PHP, Ruby, Rust and C#, including Spring, Django, Rails, NestJS, Next.js and ASP.NET.
 
+## How to Use
 
-![Repository](/img/apid/repository.png)
+1. Go to **Stack > APID > Repositories**.
+2. Filter by source or search by name. Click **Refresh** to reload the list from the connected accounts.
+3. To add a repository without connecting an account, click **Add Repo**.
+4. Attach the repository to a collection from the collection's **Settings > Repository**. **Open collection** on a row takes you to the collection it belongs to.
 
-### How to Use:
-
-1. Go to **Stack** > **APID** > **Repositories**.
-2. Review the repositories attached to your collections and the result of their latest scan.
-3. To add a repository, open the collection and attach it from the collection's [Settings](./collections/settings.md).
-4. Click **Scan** on a repository to run a scan on demand.
+| Column | Description |
+| --- | --- |
+| Repository | Repository name |
+| Source | GitHub, GitLab, Bitbucket or another Git server |
+| Default branch | The repository's default branch |
+| Visibility | Public or private |
+| Account | The connected account it comes from |
 
 :::note
-The repository is cloned read-only and removed from APID as soon as the scan completes. APID never writes to the repository.
+APID clones the repository read-only for scanning and removes the clone when the scan finishes. For pull-request setup, see [Collection Settings](./collections/settings.md#cicd).
 :::
 
-### What a Scan Finds
+## What a Scan Finds
 
-Every scan creates a new [version](./collections/versions.md) of the collection for the scanned commit. The results are shown under the collection.
+Every scan creates a new version of the collection for the scanned commit.
 
 | Result | Description |
 | --- | --- |
-| **Endpoints** | Every REST API endpoint defined in the code, with its method, path, parameters and authentication type |
-| **Sensitive Data** | Parameters and fields that carry personal or sensitive data (PII) |
-| **OWASP API Top 10** | Each endpoint is mapped against the OWASP API Top 10 (2023) risks |
-| **Code Findings (SAST)** | Unsafe code patterns found by static analysis rules |
-| **Dependencies (SCA)** | The [SBOM](./collections/sbom.md) of the application and the known vulnerabilities in its libraries, shown under [Findings](./collections/findings.md) |
+| APIs | Every REST API in the code, with its method, path, parameters and authentication |
+| Sensitive data | Parameters and fields that carry personal data (PII) |
+| OWASP API Top 10 | Each API mapped against the OWASP API Top 10 (2023) |
+| Code findings (SAST) | Unsafe code patterns |
+| Bill of material | SBOM, AI-BOM, SaaSBOM and CBOM |
+| Dependencies (SCA) | Known vulnerabilities in the libraries |
 
-### Why Scan Repositories
+## Description: Add Repo
 
-Comparing the code with the live traffic seen by the sensors exposes:
+### Source
 
-- **Shadow APIs**: endpoints that receive traffic but are not found in any scanned repository.
-- **Orphan APIs**: endpoints that exist in code but never receive traffic.
-- **Drift**: endpoints whose behaviour in traffic no longer matches the code or the declared specification.
-
-See [Change Tracking](./endpoints/change_tracking.md) for these results.
-
-### Description:
-
-##### **Repository URL**
-
-HTTPS address of the Git repository that is scanned.
+Where the repository is hosted.
 
 ```
-    Accepted values: URL
-
-    Default: Blank
+Accepted values: GitHub, GitLab, Bitbucket, Other Git
+Default: GitHub
 ```
 
-##### **Branch**
+### Name
 
-Branch that is scanned.
-
-```
-    Accepted values: String
-
-    Default: main
-```
-
-##### **Collection**
-
-The collection the repository belongs to. All APIs and findings from the scan are shown under this collection.
+Shown in the catalog.
 
 ```
-    Accepted values: Existing collection
-
-    Default: Blank
+Accepted values: String
+Default: Blank
 ```
 
-##### **Last Scan**
+### Repository URL
 
-The time, commit and result of the most recent scan. Scans run on demand, on the schedule set in the collection's [Settings](./collections/settings.md), or from a CI/CD pipeline. Every scan is listed under [Tasks](./tasks.md).
+HTTPS URL of the repository.
+
+```
+Accepted values: URL starting with https://
+Default: Blank
+```
+
+### Branch
+
+Branch to read.
+
+```
+Accepted values: String
+Default: main
+```
+
+### Access Token
+
+Needed for private repositories. Do not put a user name or password in the URL.
+
+```
+Accepted values: String
+Default: Blank
+```

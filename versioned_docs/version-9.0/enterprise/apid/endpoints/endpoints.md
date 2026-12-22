@@ -1,41 +1,42 @@
----
-sidebar_position: 1
----
-
 # Endpoints
 
-The hosts your traffic arrives at, and the collections attached to them.
+The hosts your traffic arrives at, and the collections bound to them.
 
----
+## Overview
 
-### Overview
+An endpoint is a host name, such as `api.example.com`, at which your traffic arrives. Bind collections to an endpoint so APID knows which application each request belongs to. The Endpoints page lists every endpoint with the number of collections and URIs bound to it.
 
-An **endpoint** is a host name, such as `api.example.com`, at which your traffic arrives. Attach collections to an endpoint so that APID knows which application the traffic belongs to. The Endpoints page lists every endpoint with the number of collections, APIs and URIs attached to it.
+Click an endpoint to open its tabs in the following order.
 
-Click an endpoint name to open its details: [Overview](./overview.md), [Inventory](./inventory.md), [Vulnerabilities](./vulnerabilities.md), [Change Tracking](./change_tracking.md) and [Settings](./settings.md) (General, Collections and [DAST Scan](./dast_scan.md)).
+| Tab | Description |
+| --- | --- |
+| [Overview](./overview.md) | Charts of the endpoint's APIs, vulnerabilities and traffic |
+| [Inventory](./inventory.md) | The APIs seen in live traffic, and the APIs of its collections |
+| [Vulnerabilities](./vulnerabilities.md) | Findings of the endpoint's DAST scans |
+| [Change Tracking](./change_tracking.md) | Schema drift, and zombie, shadow and orphan APIs |
+| [Rules](./rules.md) | Custom traffic rules and DAST rules for this endpoint |
+| [Agent](./agent.md) | Agents on the servers that host the endpoint |
+| [Settings](./settings.md) | General, Collections, Scanning and CI/CD |
 
-![Endpoints](/img/apid/endpoints.png)
+## How to Use
 
-### How to Use:
-
-1. Go to **Stack** > **APID** > **Endpoints**.
-2. Click **Add endpoint** button.
+1. Go to **Stack > APID > Endpoints**.
+2. Click **Add endpoint**.
 3. Enter the domain.
 4. Click **Add endpoint**.
-5. Open the new endpoint and attach collections to it from [Settings](./settings.md).
+5. Open the endpoint and bind collections to it from [Settings > Collections](./settings.md#collections).
 
-![Add endpoint](/img/apid/add_endpoint.png)
+You can also add an endpoint from the **Add endpoint** button on a row of [Shadow Services](../shadow_services.md).
 
 To delete an endpoint, click the delete icon at the end of its row.
 
-### Description:
+## Description
 
-##### **Domain**
+### Domain
 
-The host that traffic arrives at, for example `api.example.com`.
+The host that traffic arrives at, for example `api.example.com`. Use the same name that clients send in their requests.
 
 ```
-    Accepted values: Domain name
-
-    Default: Blank
+Accepted values: Domain name
+Default: Blank
 ```

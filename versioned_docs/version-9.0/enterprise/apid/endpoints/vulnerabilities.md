@@ -1,22 +1,30 @@
----
-sidebar_position: 4
----
-
 # Vulnerabilities
 
-Vulnerabilities found by scanning an endpoint.
+Findings of the vulnerability scans of an endpoint.
 
----
+## Overview
 
-### Overview
+The Vulnerabilities tab shows the alerts raised by the endpoint's DAST scans. Scans are configured in [Settings > Scanning](./settings.md#scanning).
 
-The Vulnerabilities page shows the DAST alerts raised by the vulnerability scans of the endpoint. Scans are configured and scheduled in [DAST Scan](./dast_scan.md).
+## How to Use
 
-### How to Use:
-
-1. Go to **Stack** > **APID** > **Endpoints** and select an endpoint.
+1. Go to **Stack > APID > Endpoints** and select an endpoint.
 2. Open the **Vulnerabilities** tab.
+3. Choose **Latest run** to see the findings of the most recent scan, or **All runs**.
 
-![Vulnerabilities](/img/apid/vulnerabilities.png)
+Each finding shows its severity, the alert name, URL, parameters, scan target, the run that found it, its owner and its status. Click a finding to see:
 
-Each finding shows its severity, the alert name, the URL, the scan target, the finding details and the scan run that found it. If the list is empty, configure and run a scan in [DAST Scan](./dast_scan.md). The list can be exported to CSV. PDF reports of the completed scans of all endpoints are available in [Reports](../reports.md).
+| Section | Description |
+| --- | --- |
+| Overview | Description, occurrences, CVE and CVSS score where known |
+| Request / Response | The request that triggered the alert and the response |
+| References | Links to more information |
+| Workflow | Owner, status and history |
+
+### Retest a Finding
+
+After a fix, click **Retest** on the finding. APID repeats the check that raised it and closes the finding if the issue is gone.
+
+### Scan Runs
+
+Open **Scan runs** to see every run of the endpoint's scan with its status and progress. Pause, resume or cancel a running scan, and click **Generate PDF report** on a finished run to download its report.

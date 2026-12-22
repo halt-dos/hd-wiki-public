@@ -1,38 +1,36 @@
----
-sidebar_position: 4
----
+# Bill of Material
 
-# SBOM
+What an application is built from and what it depends on.
 
-The libraries and components that an application is built from.
+## Overview
 
----
+Every repository scan builds four bills of material for the collection. Select one at the top of the tab.
 
-### Overview
+| Bill | Lists |
+| --- | --- |
+| SBOM | Libraries and frameworks, with version, ecosystem, direct or indirect dependency, and known vulnerabilities |
+| AI-BOM | AI models, providers, SDKs, MCP servers, agent instructions and AI coding tools found in the code |
+| SaaSBOM | Third-party services the code calls, with category, region and the credentials they use |
+| CBOM | Certificates, keys, algorithms and crypto libraries, with expiry dates and known CVEs |
 
-The **Software Bill of Materials (SBOM)** lists every library and framework used by the collection's services, together with its version, ecosystem and known vulnerabilities. The SBOM is created automatically by a repository scan, or it can be imported. The summary at the top shows the number of components (total, direct and indirect) and the vulnerabilities (affected components, critical and high).
+Each list shows the risks found for its components. Use the version bar to pick a version and **Compare** it with another; the **Changed only** filter shows what was added, removed, upgraded or downgraded.
 
-![SBOM](/img/apid/collection_sbom.png)
+## How to Use
 
-### How to Use:
+1. Go to **Stack > APID > Collections** and select a collection.
+2. Open **Bill of Material** and select SBOM, AI-BOM, SaaSBOM or CBOM.
+3. Search, or filter by risk and by change.
+4. Click a component to see its details.
 
-1. Go to **Stack** > **APID** > **Collection** and select a collection.
-2. Open the **SBOM** tab.
-3. To add your own SBOM, click **Import SBOM** button.
-4. Select the file and click **Import**.
+### Import an SBOM
 
-![Import SBOM](/img/apid/import_sbom.png)
-
-Use the search box to find a component or license, the **Ecosystem** and **Dependency** filters to narrow the list, and **Vulnerable** to show only the components with known vulnerabilities. Click **Generate report** to create a report, or **Export CSV** to download the list.
-
-### Description:
-
-##### **File**
-
-A CycloneDX JSON document, such as the output of cdxgen. The page shows the latest import.
+To add your own SBOM, open **SBOM**, click **Import SBOM**, select the file and click **Import**. The page shows the latest import.
 
 ```
-    Accepted values: CycloneDX JSON file
-
-    Default: Blank
+Accepted values: CycloneDX JSON file, such as the output of cdxgen
+Default: Blank
 ```
+
+:::note
+Each scan type shows its newest run. A scan that ran only SAST keeps the earlier SBOM.
+:::

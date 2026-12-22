@@ -1,41 +1,28 @@
----
-sidebar_position: 2
----
-
 # Overview
 
-Charts of the vulnerabilities, APIs and traffic of an endpoint.
+A summary of the APIs, vulnerabilities and traffic of an endpoint.
 
----
+## Overview
 
-### Overview
+The Overview tab summarizes what APID has learned about the endpoint in the selected time range. The cards at the top show:
 
-The Overview page summarizes what APID has learned about an endpoint during the selected time range. Use the date range selector to change the period (for example Past 1 Hour, Today, This Week, This Month or a Custom Range), the refresh button to reload, and the **Collection** filter to look at one collection only. **Auto 10s** refreshes the charts automatically every 10 seconds. Every chart can be shown as a table or downloaded.
+| Card | Shows |
+| --- | --- |
+| Attack surface | Total APIs, how many are unauthenticated and how many handle personal data (PII) |
+| Vulnerabilities | Open vulnerabilities by severity |
+| API hygiene | Zombie, orphan and shadow APIs |
 
-### How to Use:
+Below the cards, the dashboards show the API, vulnerability and traffic charts.
 
-1. Go to **Stack** > **APID** > **Endpoints** and select an endpoint.
+## How to Use
+
+1. Go to **Stack > APID > Endpoints** and select an endpoint.
 2. Open the **Overview** tab.
-3. Select **Vulnerability Summary**, **API Summary** or **Traffic Summary**.
+3. Use the **Collection** filter to look at one collection only.
+4. Select the time range, for example Past 1 Hour, Today, This Week, This Month or a custom range, and click refresh. **Live · 10s** refreshes the charts every 10 seconds.
 
-### Vulnerability Summary
-
-Top OWASP tags, vulnerability types and vulnerability severities.
-
-![Vulnerability Summary](/img/apid/overview_vulnerability.png)
-
-### API Summary
-
-Top URIs, methods, authentication types, languages, content types and sources of the APIs.
-
-![API Summary](/img/apid/overview_api.png)
-
-### Traffic Summary
-
-Top URIs, user agents, source IP addresses, countries, matched rules, browsers, devices and operating systems of the requests.
-
-![Traffic Summary](/img/apid/overview_traffic.png)
+Every chart can be shown as a table or downloaded.
 
 :::note
-The charts are built from the traffic that is attributed to the collections attached to the endpoint. If no collection is attached to the endpoint, the charts stay empty. See [Settings](./settings.md).
+The charts only count traffic that is bound to a collection. If no collection is bound to the endpoint, they stay empty. See [Endpoint Settings](./settings.md).
 :::

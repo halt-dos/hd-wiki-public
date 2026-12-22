@@ -1,65 +1,63 @@
----
-sidebar_position: 4
----
-
 # Sensors
 
 Choose where APID learns about your traffic from.
 
----
+## Overview
 
-### Overview
+Sensors discover the APIs that are actually used. Each request is attributed to an endpoint by its host. APID has two sensors: the **Log sensor** for access logs and the **Traffic sensor** for mirrored network traffic. For HTTPS traffic the Traffic sensor cannot decrypt, use an [Agent](./endpoints/agent.md).
 
-Sensors discover the APIs that are **actually being used**. Traffic is attributed to an endpoint by its host. APID provides two kinds of sensors, and lists the hosts it has seen that belong to no collection.
+## How to Use
 
-![Sensors](/img/apid/sensors.png)
+1. Go to **Stack > APID > Sensors**.
+2. Configure the Log sensor, the Traffic sensor or both.
+3. Click **Save**.
 
-### How to Use:
+## Log Sensor
 
-1. Go to **Stack** > **APID** > **Sensors**.
-2. Configure the **Log sensor** or the **Traffic sensor**.
-3. Click **Save** or **Save & apply**.
+Learns from access logs. APID listens on UDP addresses to which a WAF or web server sends its logs. Because logs are written after TLS is terminated, the Log sensor sees HTTPS requests in full.
 
-### Log Sensor
+Click **Add log sensor** to add a listener.
 
-Learns from access logs. APID listens on UDP addresses to which a product, such as a WAF, sends its logs. Click **Add log sensor** to add a listener.
-
-![Add log sensor](/img/apid/add_log_sensor.png)
-
-##### **Source Type**
+### Source Type
 
 The product that produces the logs.
 
 ```
-    Accepted values: WAF
-
-    Default: WAF
+Accepted values: WAF, Nginx, Apache, Tomcat, IIS, Other
+Default: WAF
 ```
 
-##### **Listeners**
+### Log Template
 
-UDP address and port to listen on, for example `0.0.0.0:9000`. Configure the log source to send its logs to this address.
-
-```
-    Accepted values: IP address:Port
-
-    Default: Blank
-```
-
-### Traffic Sensor
-
-Captures traffic from the network. Type a port and press Enter to add it.
-
-##### **Listeners**
-
-TCP ports the sensor mirrors, for example `80` and `443`.
+For source type **Other**: the template that describes the log format. Create templates in **Resources > Log templates**.
 
 ```
-    Accepted values: TCP ports
-
-    Default: Blank
+Accepted values: Log template
+Default: Blank
 ```
 
-### Shadow Services
+### Listeners
 
-Hosts that serve traffic but belong to no collection, which means they have no formal owner or oversight. For every host the table shows the protocol (for example HTTPS and the offered HTTP versions and TLS version), the number of hits, the clients, the servers and when it was last seen. Use the **Protocol** filter to narrow the list. Click **Add endpoint** on a row to bring its endpoints under discovery.
+UDP address and port to listen on. Configure the log source to send its logs to this address.
+
+```
+Accepted values: IP address:Port, for example 0.0.0.0:9000
+Default: Blank
+```
+
+## Traffic Sensor
+
+Captures traffic mirrored to the appliance, for example from a SPAN port. It never sits in the traffic path.
+
+### Listeners
+
+TCP ports to capture. Type a port and press Enter.
+
+```
+Accepted values: TCP ports, for example 80 and 443
+Default: Blank
+```
+
+:::note
+The Traffic sensor decrypts HTTPS only with the server's certificate and only for TLS 1.2 with RSA key exchange. TLS 1.3 and TLS 1.2 with ECDHE are seen as encrypted hosts in [Shadow Services](./shadow_services.md) unless an Agent is installed.
+:::

@@ -1,42 +1,29 @@
----
-sidebar_position: 3
----
-
 # Inventory
 
-APIs seen on an endpoint, and the collections attached to it.
+The APIs seen on an endpoint, and the APIs of its collections.
 
----
+## Overview
 
-### Overview
+The Inventory tab lists the APIs that APID knows for the endpoint, in two views.
 
-The Inventory page lists the APIs that APID knows about for the endpoint. It has two views.
+## How to Use
 
-### How to Use:
-
-1. Go to **Stack** > **APID** > **Endpoints** and select an endpoint.
+1. Go to **Stack > APID > Endpoints** and select an endpoint.
 2. Open the **Inventory** tab.
 3. Select **Live traffic** or **Collections**.
 
 ### Live Traffic
 
-APIs that the sensors have seen on this endpoint. For every API the table shows the URI, its methods, the number of hits, whether it is authenticated, its findings and when it was last seen.
-
-![Inventory](/img/apid/inventory.png)
-
-Use the filters to narrow the list:
+The APIs that the sensors and agents have seen on this endpoint. For each API the table shows the URI, methods, hits, authentication, personal data, exposure, scheme and when it was last seen. Click an API to see its path, query and body parameters, headers, cookies, response fields and findings.
 
 | Filter | Description |
 | --- | --- |
-| **Method** | Show only APIs using a particular HTTP method |
-| **Severity** | Show only APIs with findings of a particular severity |
-| **Findings** | Show all APIs, or only those with findings |
-| **Sort** | Sort by hits or other columns |
+| Method | Show only APIs that use a given HTTP method |
+| Type | Show one group of requests, such as sensitive file requests |
+| Sort | Sort by hits or by another column |
 
-Click **Refresh** to reload the list, **Generate report** to create a report, or **Export CSV** to download the table.
+Click **Refresh** to reload the list or **Delete** to remove selected entries. Entries that are not seen again are removed after the retention period set in [Settings > General](./settings.md#general).
 
 ### Collections
 
-APIs that come from the collections attached to the endpoint, for example from source code. If no collection is attached, the page says so.
-
-![Inventory Collections](/img/apid/inventory_collections.png)
+The APIs of the collections bound to the endpoint, from source code, imported specifications or traffic. If no collection is bound, the page says so.

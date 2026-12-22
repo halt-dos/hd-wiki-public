@@ -1,39 +1,42 @@
----
-sidebar_position: 5
----
-
 # Change Tracking
 
-See how the APIs behind an endpoint change.
+How the APIs behind an endpoint change over time.
 
----
+## Overview
 
-### Overview
+Change Tracking compares the APIs of the collections bound to the endpoint, commit by commit, and compares live traffic with the repository code.
 
-Change Tracking shows what has changed in the APIs of the collections bound to the endpoint.
+## How to Use
 
-### How to Use:
-
-1. Go to **Stack** > **APID** > **Endpoints** and select an endpoint.
+1. Go to **Stack > APID > Endpoints** and select an endpoint.
 2. Open the **Change Tracking** tab.
 3. Select **Schema Drift** or **Zombie & Shadow**.
 
 ### Schema Drift
 
-Changes to the schemas and versions of an API between two scans. The table shows the collection, the type of change, the method, the URI, the changes detected and when they were detected. Use the buttons at the top to show only **Schema changed**, **Version added** or **Version deprecated** events.
+What changed in the APIs between two scans of a collection. The first scan of a collection is its baseline. The table shows the collection, the type of change, its severity, the API, the changes detected and when they were detected.
 
-![Schema Drift](/img/apid/schema_drift.png)
+| Change type | Description |
+| --- | --- |
+| Added | A new API appeared in the code |
+| Removed | An API was removed from the code |
+| Schema changed | The parameters, body or response of an API changed |
+| Version added | A new version of an API appeared, for example `/v2` |
+| Version deprecated | An API version was retired |
+| Auth | The authentication of an API changed |
 
-### Zombie & Shadow APIs
+### Zombie & Shadow
 
-APIs that fall outside the baseline of the collection.
+Live traffic on the endpoint compared with the repository code and its history.
 
 | Type | Description |
 | --- | --- |
-| **Zombie** | The API is in the baseline, but there has been no traffic for it within the threshold period. |
-| **Shadow** | The API receives live traffic and is not in the baseline, but is present in the source code. |
-| **Rogue** | The API receives live traffic and is neither in the baseline nor in the source code. |
+| Zombie | Still called, but removed or retired in an earlier commit |
+| Shadow | Called, but never in the repository code |
+| Orphan | In the latest code, but not called in the last 30 days |
 
-Click **Run detection** to look for these APIs now. The table shows the collection, type, method, URI, source, severity and baseline of every detected API, and can be exported to CSV.
+Click **Run detection** to check now. The table shows the collection, type, method, URI, source, severity and when the API was detected, and can be filtered by type.
 
-![Zombie and Shadow APIs](/img/apid/zombie_shadow.png)
+:::note
+Zombie and shadow detection needs a repository attached to the collection. Without one, APID has no code to compare traffic with.
+:::

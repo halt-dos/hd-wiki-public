@@ -1,106 +1,80 @@
----
-sidebar_position: 10
----
+# WAF Integration
 
-# Integration
+Turn APID findings into WAF rules.
 
-Share what APID learns with a web application firewall.
+## Overview
 
----
+A WAF integration lets APID suggest a rule for each DAST finding and create it on the WAF. With a Haltdos WAF, APID can create the rule itself; with an external WAF, it suggests the rule only. The WAF can also pull the IP addresses of recent attackers that APID has seen, as a threat intelligence feed.
 
-### Overview
+The list shows every integration with its WAF, status and whether it can create rules or only suggest them.
 
-An integration sends information from APID to a WAF, so that the WAF protects your APIs based on what APID has discovered. The summary at the top shows the total number of integrations, how many are connected or failed, and how many endpoints and rules were shared with WAFs. The list shows every integration with its WAF, shares, sync interval, status and last sync.
+## How to Use
 
-![Integration](/img/apid/integration.png)
-
-### How to Use:
-
-1. Go to **Stack** > **APID** > **Integration**.
-2. Click **Add integration** button.
+1. Go to **Stack > APID > Integration > WAF Integration**.
+2. Click **Add integration**.
 3. Configure your settings.
 4. Click **Save integration**.
 
-![Add integration](/img/apid/add_integration.png)
+## Description
 
-### Description:
+### Name
 
-##### **Name**
-
-Name shown in the list.
+Shown in the list.
 
 ```
-    Accepted values: String
-
-    Default: Blank
+Accepted values: String
+Default: Blank
 ```
 
-##### **WAF**
+### WAF
 
-Which firewall receives the information.
-
-```
-    Accepted values: HaltDOS WAF, External WAF
-
-    Default: HaltDOS WAF
-```
-
-##### **WAF Listener**
-
-The listener on this stack that is protected.
+Which firewall receives the rules. Only a Haltdos console can create the suggested rule.
 
 ```
-    Accepted values: Listener
-
-    Default: Blank
+Accepted values: Haltdos WAF, External WAF
+Default: Haltdos WAF
 ```
 
-##### **Share Endpoints**
+### WAF Console Address
 
-Send discovered APIs so that the WAF only allows known ones.
-
-```
-    Accepted values: Enabled, Disabled
-
-    Default: Enabled
-```
-
-##### **Virtual Patching**
-
-Turn found vulnerabilities into protective rules.
+Where APID reaches the firewall.
 
 ```
-    Accepted values: Enabled, Disabled
-
-    Default: Disabled
+Accepted values: URL starting with https://, for example https://waf.example.com:9000
+Default: Blank
 ```
 
-##### **Share Incidents**
+### WAF Stack ID
 
-Pass APID incidents to the WAF.
-
-```
-    Accepted values: Enabled, Disabled
-
-    Default: Enabled
-```
-
-##### **Sync**
-
-How often the information is sent.
+The stack on the WAF console the rule is created in.
 
 ```
-    Accepted values: Interval
-
-    Default: Every hour
+Accepted values: Stack ID
+Default: Blank
 ```
 
-##### **Enabled**
+### API Token
+
+Token APID uses to create rules on the WAF.
+
+```
+Accepted values: String
+Default: Blank
+```
+
+### Attacker IP Feed
+
+The address from which the WAF pulls recent APID attacker IPs. On the WAF, add a threat intel source of type **API** with resource type **IP_FEED** pointing at this address, then attach the feed where it should block.
+
+```
+Accepted values: Shown by the console
+```
+
+### Enabled
 
 Pause the integration without deleting it.
 
 ```
-    Accepted values: Enabled, Disabled
-
-    Default: Enabled
+Accepted values: Enabled, Disabled
+Default: Enabled
 ```

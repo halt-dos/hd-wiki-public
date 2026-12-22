@@ -29,6 +29,22 @@
   }
 }
 
+.apid-sidebar-heading {
+  --apid-sidebar-logo: url('/img/logo/logo_light.png');
+
+  html[data-theme='dark'] & {
+    --apid-sidebar-logo: url('/img/logo/logo_dark.png');
+  }
+
+  > .menu__list-item-collapsible > .menu__link::before {
+    content: '';
+    flex: 0 0 5rem;
+    height: 1.25rem;
+    margin-inline-end: 0.5rem;
+    background: var(--apid-sidebar-logo) center / contain no-repeat;
+  }
+}
+
 .menu__list-item--collapsed {
   .menu__list-item-collapsible {
     &::before {
