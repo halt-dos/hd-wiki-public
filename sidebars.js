@@ -217,6 +217,7 @@ const sidebars = {
     {
       type: 'category',
       label: 'Global Server Load Balancer',
+      className: 'gslb-sidebar-heading',
       collapsed: true,
       link: {
         type: 'doc',

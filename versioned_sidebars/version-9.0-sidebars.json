@@ -54,7 +54,8 @@
   "gslb_sidebar": [
     {
       "type": "category",
-      "label": "Global Server Load Balancer",
+      "label": "GSLB DOCS",
+      "className": "gslb-sidebar-heading",
       "collapsed": true,
       "link": {
         "type": "doc",
