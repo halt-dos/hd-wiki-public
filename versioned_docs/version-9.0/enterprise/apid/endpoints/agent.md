@@ -8,6 +8,8 @@ A passive sensor cannot decrypt traffic that uses forward secrecy, which covers 
 
 The agent does not proxy or change traffic. It records a sample of requests within the CPU and memory limits you set.
 
+![DVWA Agent page with Add agent and Agent Endpoint controls](/img/apid/v9/demo/endpoint-agent.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Endpoints** and select an endpoint.

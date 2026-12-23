@@ -13,6 +13,8 @@ Add your own static-analysis rules, or tune the built-in ones, for this collecti
 | Whitelist | Hides findings from matching files or rules. Ignored findings also stop failing the CI/CD gate and are counted in the scan's notices |
 | Override | Changes the severity of matching findings, or turns a rule off |
 
+![Code, Secrets, Whitelist, and Override rules on the Juice Shop demo repository](/img/apid/v9/demo/collection-rules.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Collections** and select a collection.

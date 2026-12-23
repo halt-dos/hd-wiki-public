@@ -13,6 +13,8 @@ Incidents lists the events that affected your endpoints. Filter them by category
 | Error | Errors returned by the upstream servers |
 | Health | Changes in the health of a server |
 
+![Incident filters and columns in the demo, with individual incidents omitted](/img/apid/v9/demo/incidents.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Incidents**.

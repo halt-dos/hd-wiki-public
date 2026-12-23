@@ -18,6 +18,8 @@ Click an endpoint to open its tabs in the following order.
 | [Agent](./agent.md) | Agents on the servers that host the endpoint |
 | [Settings](./settings.md) | General, Collections, Scanning and CI/CD |
 
+![Endpoint list showing the DVWA test endpoint and Add endpoint button](/img/apid/v9/demo/endpoints.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Endpoints**.

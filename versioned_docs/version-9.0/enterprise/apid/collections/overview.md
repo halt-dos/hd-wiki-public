@@ -15,6 +15,8 @@ The Overview tab shows the collection at a glance.
 | Remediation | Open findings by status: open, in progress, resolved, accepted, snoozed and suppressed |
 | Top vulnerabilities | The most serious open findings with their owner and status |
 
+![Scan options, API inventory, and authorization findings for OWASP Juice Shop](/img/apid/v9/demo/collection-overview.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Collections** and select a collection.

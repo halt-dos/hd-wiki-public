@@ -10,6 +10,8 @@ AI providers power AI code review and the AI confidence score for SAST findings.
 Source files of the scanned repositories are sent to the provider. To keep code on premises, use Ollama or an OpenAI-compatible server inside your network.
 :::
 
+![AI Providers settings in the Haltdos demo](/img/apid/v9/demo/ai-providers.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Integration > AI Providers**.

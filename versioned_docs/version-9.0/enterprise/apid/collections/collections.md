@@ -8,6 +8,8 @@ A collection holds the APIs of one application, and everything APID learns about
 
 The Collections page lists every collection with its number of APIs, risk, critical and high findings, unauthenticated APIs, APIs handling personal data, and the state of its pull-request gate.
 
+![Repositories view showing only OWASP test fixtures](/img/apid/v9/demo/repositories.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Collections**.

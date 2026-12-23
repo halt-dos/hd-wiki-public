@@ -3,11 +3,17 @@ sidebar_position: 11
 displayed_sidebar: apid_sidebar
 ---
 
+import VersionedLink from '@site/src/components/VersionedLink';
+
 # API Discovery & Security (APID)
 
 Haltdos APID builds an inventory of APIs from live traffic and source code. Use it to discover undocumented APIs, review findings from security scans, and track fixes.
 
 APID is available from the stack menu: go to **Stack > APID**.
+
+The screenshots show selected test fixtures in the [Haltdos demo stack](https://demo.haltdos.com/stack/WPKQCWTP3B/overview). The demo uses **Repositories** for the feature called **Collections** in these guides.
+
+![APID navigation and the DVWA test endpoint in the Haltdos demo](/img/apid/v9/demo/endpoints.png)
 
 ## Benefits of Haltdos APID
 
@@ -65,5 +71,5 @@ New to APID? Follow the [Getting Started](./apid/getting_started.md) guide to se
 | [Incidents](./apid/incidents.md) | Dropped and recorded requests, upstream errors and server health changes |
 | [Access Logs](./apid/access_logs.md) | Individual requests parsed from your servers' access logs |
 | [Suggestions](./apid/suggestions.md) | Recommended WAF rules and virtual patches |
-| [Tasks](./apid/tasks.md) | Findings assigned to people, and what has been closed |
+| <VersionedLink to="v9/enterprise/apid/tasks" style={{ color: '#00866a' }}>Tasks</VersionedLink> | Findings assigned to people, and what has been closed |
 | Integration | Connect [source control](./apid/source_control.md), configure the [WAF integration](./apid/integration.md), and manage [AI providers](./apid/ai_providers.md) |

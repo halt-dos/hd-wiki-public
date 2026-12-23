@@ -6,6 +6,8 @@ The APIs seen on an endpoint, and the APIs of its collections.
 
 The Inventory tab lists the APIs that APID knows for the endpoint, in two views.
 
+![Live traffic tabs and filters for the DVWA test endpoint](/img/apid/v9/demo/endpoint-inventory.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Endpoints** and select an endpoint.

@@ -6,6 +6,8 @@ How the APIs behind an endpoint change over time.
 
 Change Tracking compares the APIs of the collections bound to the endpoint, commit by commit, and compares live traffic with the repository code.
 
+![Schema Drift and Zombie and Shadow views for DVWA in the demo](/img/apid/v9/demo/endpoint-change-tracking.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Endpoints** and select an endpoint.

@@ -14,6 +14,8 @@ The Overview tab summarizes what APID has learned about the endpoint in the sele
 
 Below the cards, the dashboards show the API, vulnerability and traffic charts.
 
+![Attack surface, vulnerability, and API hygiene cards for DVWA in the demo](/img/apid/v9/demo/endpoint-overview.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Endpoints** and select an endpoint.

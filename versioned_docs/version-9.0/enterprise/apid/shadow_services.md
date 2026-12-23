@@ -17,6 +17,8 @@ For each host the table shows:
 | Servers | Server IP addresses and ports |
 | Last Seen | When the host was last seen |
 
+![Shadow Services columns and protocol filter in the demo, with host records omitted](/img/apid/v9/demo/shadow-services.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Shadow Services**.

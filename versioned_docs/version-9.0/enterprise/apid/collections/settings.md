@@ -8,6 +8,8 @@ The Settings tab has three sections: **Repository**, **CI/CD** and **Scanning**.
 
 The Git repository APID imports and scans for this collection. One repository can be attached to each collection, picked from the [Repositories](../repositories.md) catalog.
 
+![Git repository settings for OWASP Juice Shop in the demo](/img/apid/v9/demo/collection-settings-repository.png)
+
 ### How to Use
 
 1. Go to **Stack > APID > Collections** and select a collection.
@@ -115,6 +117,8 @@ The recent evaluations of pull requests. The check labels risk; it does not bloc
 
 Each entry shows the pull request, its branches, the new APIs, new unauthenticated APIs, new findings and the reasons. Pull requests into the repository branch are checked, and merges into it refresh the baseline.
 
+![Pull request quality gate settings for the OWASP Juice Shop test repository](/img/apid/v9/demo/collection-settings-cicd.png)
+
 ## Scanning
 
 Which scans run on this collection, and how often.
@@ -149,3 +153,5 @@ How often the scan types above run. Off means nothing runs on a schedule.
 Accepted values: Off, Daily, Weekly, Monthly
 Default: Off
 ```
+
+![Scan types and schedule for the OWASP Juice Shop test repository](/img/apid/v9/demo/collection-settings-scanning.png)

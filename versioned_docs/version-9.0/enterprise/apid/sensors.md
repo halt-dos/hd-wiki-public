@@ -6,6 +6,8 @@ Choose where APID learns about your traffic from.
 
 Sensors discover the APIs that are actually used. Each request is attributed to an endpoint by its host. APID has two sensors: the **Log sensor** for access logs and the **Traffic sensor** for mirrored network traffic. For HTTPS traffic the Traffic sensor cannot decrypt, use an [Agent](./endpoints/agent.md).
 
+![Log sensor and Traffic sensor controls in the demo](/img/apid/v9/demo/sensors.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Sensors**.

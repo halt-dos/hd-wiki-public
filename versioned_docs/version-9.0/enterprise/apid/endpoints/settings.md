@@ -8,6 +8,8 @@ The Settings tab has four sections: **General**, **Collections**, **Scanning** a
 
 The host this endpoint answers for, and what identifies it.
 
+![DVWA endpoint General settings in the demo](/img/apid/v9/demo/endpoint-settings-general.png)
+
 ### How to Use
 
 1. Go to **Stack > APID > Endpoints** and select an endpoint.
@@ -75,6 +77,8 @@ Decide which part of the traffic belongs to which collection. A binding sends ev
 
 To split one endpoint between several applications, add one binding per path.
 
+![Repository binding settings for the DVWA endpoint in the demo](/img/apid/v9/demo/endpoint-settings-collections.png)
+
 ### URI
 
 Requests whose path starts with this URI belong to the collection.
@@ -105,6 +109,8 @@ Default: Not specified
 ## Scanning
 
 The DAST scan schedule, the cool-off period and the scan profile of the endpoint. Each part is saved with its own **Save** button.
+
+![DVWA scan schedule and cool-off controls in the demo](/img/apid/v9/demo/endpoint-settings-scanning.png)
 
 ### Scan Schedule
 
@@ -211,3 +217,5 @@ With the deploy webhook, save the section to generate a deploy key. Add it to th
 :::note
 Select at least one scan type in the Scanning section, or deployments are rejected.
 :::
+
+![DVWA deployment scanning controls in the demo](/img/apid/v9/demo/endpoint-settings-cicd.png)

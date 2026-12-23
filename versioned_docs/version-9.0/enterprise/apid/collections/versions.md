@@ -6,6 +6,8 @@ Every scanned version of the source code.
 
 Every complete repository scan creates one version of the collection for the scanned commit, newest first. The first version is the baseline and the newest is marked **LATEST**. Only the last 10 versions are kept.
 
+![Versions tab for the OWASP Juice Shop demo repository](/img/apid/v9/demo/collection-versions.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Collections** and select a collection.

@@ -14,6 +14,8 @@ A task is a finding assigned to a person with a due date. Tasks are created from
 | Critical + High closed on time | Share of critical and high tasks closed by their due date |
 | Avg days to close | Average time from assignment to closing |
 
+![Demo task dashboard with assignee and finding records omitted](/img/apid/v9/demo/tasks.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Tasks**.

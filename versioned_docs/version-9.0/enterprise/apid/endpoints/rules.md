@@ -6,6 +6,8 @@ Custom traffic rules and DAST rules for one endpoint.
 
 The Rules tab has two sets of rules that apply only to this endpoint. Select **Traffic Rules** or **DAST Rules** at the top.
 
+![Traffic Rules view and DAST Rules tab for the DVWA test endpoint](/img/apid/v9/demo/endpoint-rules.png)
+
 ## Traffic Rules
 
 Custom WAF rules matched against the endpoint's live traffic. Matches are recorded as incidents. A rule can also be created on a connected Haltdos WAF from its row, so the WAF enforces it.

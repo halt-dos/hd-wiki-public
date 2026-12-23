@@ -11,6 +11,8 @@ You can connect:
 - **GitHub, GitLab or Bitbucket** accounts or organizations, through the provider's app installation or sign-in.
 - **Self-hosted servers**: GitHub Enterprise Server, GitLab Self-Managed or Bitbucket Data Center, with a server URL, user name and access token.
 
+![Source Control integration controls in the demo, with connected accounts omitted](/img/apid/v9/demo/source-control.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Integration > Source Control**.

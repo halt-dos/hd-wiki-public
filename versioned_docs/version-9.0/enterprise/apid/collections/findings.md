@@ -16,6 +16,8 @@ The Findings tab lists everything the repository scans found in the selected ver
 
 The summary at the top shows open findings by severity and by source, and the remediation status.
 
+![Findings overview by severity and source for OWASP Juice Shop in the demo](/img/apid/v9/demo/collection-findings.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Collections** and select a collection.

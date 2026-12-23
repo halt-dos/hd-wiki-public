@@ -32,6 +32,8 @@ See [Sensors](./sensors.md) for details.
 For HTTPS traffic that the Traffic sensor cannot decrypt, such as TLS 1.3, install an [Agent](./endpoints/agent.md) on the servers after Step 3.
 :::
 
+![Log and traffic sensor setup in the demo](/img/apid/v9/demo/sensors.png)
+
 ## Step 2: Create a Collection
 
 A collection holds the APIs of one application.
@@ -42,6 +44,8 @@ A collection holds the APIs of one application.
 4. Click **Add collection**.
 
 See [Collections](./collections/collections.md) for details.
+
+![Demo Repositories page with OWASP test repositories](/img/apid/v9/demo/repositories.png)
 
 ## Step 3: Add and Configure an Endpoint
 
@@ -59,6 +63,8 @@ If your host is already listed in **Shadow Services**, click **Add endpoint** on
 
 See [Endpoints](./endpoints/endpoints.md) for details.
 
+![General settings on the DVWA demo endpoint](/img/apid/v9/demo/endpoint-settings-general.png)
+
 ## Step 4: Bind the Collection to the Endpoint
 
 APID decides which collection a request belongs to from the start of its path. Traffic that is not bound to a collection does not appear in the endpoint's analytics.
@@ -71,6 +77,8 @@ APID decides which collection a request belongs to from the start of its path. T
 6. Click **Save binding**.
 
 To split one endpoint between several applications, add one binding per path, each with a different collection.
+
+![Repository binding settings and Add binding control in the demo](/img/apid/v9/demo/endpoint-settings-collections.png)
 
 ### Check That Traffic Is Discovered
 
@@ -102,6 +110,8 @@ A repository scan lists the APIs defined in the code, finds code weaknesses and 
 
 See [Collection Settings](./collections/settings.md).
 
+![Repository settings for OWASP Juice Shop in the demo](/img/apid/v9/demo/collection-settings-repository.png)
+
 ## Step 6: Scan for Vulnerabilities (Optional)
 
 1. Open the endpoint and go to **Settings > Scanning**.
@@ -111,12 +121,16 @@ See [Collection Settings](./collections/settings.md).
 
 Findings appear under **Vulnerabilities**. See [Endpoint Settings](./endpoints/settings.md).
 
+![Scan schedule on the DVWA test endpoint](/img/apid/v9/demo/endpoint-settings-scanning.png)
+
 ## Step 7: Check Pull Requests and Deployments (Optional)
 
 - **Pull requests:** open the collection, go to **Settings > CI/CD**, turn on **Gate enabled**, choose how pull requests reach APID (GitHub App or GitHub Action), and click **Save Changes**.
 - **Deployments:** open the endpoint, go to **Settings > CI/CD** and turn on **Scan on deploy** to run the DAST scan after each deployment.
 
 See [Collection Settings](./collections/settings.md) and [Endpoint Settings](./endpoints/settings.md).
+
+![Deployment scanning settings for the DVWA test endpoint](/img/apid/v9/demo/endpoint-settings-cicd.png)
 
 ## Step 8: Connect a WAF (Optional)
 
@@ -125,6 +139,8 @@ See [Collection Settings](./collections/settings.md) and [Endpoint Settings](./e
 3. Click **Save integration**.
 
 See [WAF Integration](./integration.md).
+
+![WAF Integration page in the demo](/img/apid/v9/demo/waf-integration.png)
 
 ## After Setup
 

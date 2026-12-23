@@ -6,6 +6,8 @@ Findings of the vulnerability scans of an endpoint.
 
 The Vulnerabilities tab shows the alerts raised by the endpoint's DAST scans. Scans are configured in [Settings > Scanning](./settings.md#scanning).
 
+![DVWA vulnerability findings and Scan runs controls in the demo](/img/apid/v9/demo/endpoint-vulnerabilities.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Endpoints** and select an endpoint.

@@ -85,7 +85,7 @@
   "apid_sidebar": [
     {
       "type": "category",
-      "label": "APID",
+      "label": "APID DOCS",
       "className": "apid-sidebar-heading",
       "collapsed": true,
       "items": [

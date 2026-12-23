@@ -10,6 +10,8 @@ A repository scan reads the code itself, so it finds APIs that exist in code but
 
 APID detects the languages and frameworks of the repository and extracts REST API endpoints with framework-aware parsing, for Java, JavaScript and TypeScript, Python, Go, PHP, Ruby, Rust and C#, including Spring, Django, Rails, NestJS, Next.js and ASP.NET.
 
+![Demo repository catalog with OWASP Juice Shop and OWASP Vulnerable App](/img/apid/v9/demo/repositories.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Repositories**.

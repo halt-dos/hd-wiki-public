@@ -8,6 +8,8 @@ A WAF integration lets APID suggest a rule for each DAST finding and create it o
 
 The list shows every integration with its WAF, status and whether it can create rules or only suggest them.
 
+![WAF Integration page and Add integration control in the demo](/img/apid/v9/demo/waf-integration.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Integration > WAF Integration**.

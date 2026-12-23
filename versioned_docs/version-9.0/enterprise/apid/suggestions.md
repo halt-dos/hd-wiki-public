@@ -18,6 +18,8 @@ Rules suggested from the incidents on your endpoints, most important first.
 
 Click a suggestion to see what to do, the evidence and the WAF rule as JSON, which you can copy. Click **Create whitelist rule** to add the rule to the endpoint directly.
 
+![From incidents view of Suggestions in the demo](/img/apid/v9/demo/suggestions-incidents.png)
+
 ## From Scans
 
 Virtual patches for vulnerable libraries found by SCA. A virtual patch blocks the exploit of a CVE until the library is upgraded.
@@ -28,6 +30,8 @@ Virtual patches for vulnerable libraries found by SCA. A virtual patch blocks th
 | Deploy to the WAF | Deploys locally, then pushes the rule to the WAF console |
 
 The State column shows whether a patch is not deployed, partly deployed or deployed on the endpoints bound to the collection. If no signature is published for a CVE, upgrading is the only remedy.
+
+![From scans view of Suggestions in the demo](/img/apid/v9/demo/suggestions-scans.png)
 
 ## How to Use
 

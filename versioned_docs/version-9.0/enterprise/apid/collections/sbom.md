@@ -15,6 +15,8 @@ Every repository scan builds four bills of material for the collection. Select o
 
 Each list shows the risks found for its components. Use the version bar to pick a version and **Compare** it with another; the **Changed only** filter shows what was added, removed, upgraded or downgraded.
 
+![SBOM, AI-BOM, SaaSBOM, and CBOM tabs for OWASP Juice Shop](/img/apid/v9/demo/collection-sbom.png)
+
 ## How to Use
 
 1. Go to **Stack > APID > Collections** and select a collection.

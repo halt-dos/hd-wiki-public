@@ -2,6 +2,8 @@
 
 This review records the corrections and new coverage in the version 9.0 APID documentation rewrite. [Source review in Claude](https://claude.ai/artifact/BBRC7iJGZrRMKpKHcopnLn#review)
 
+![APID menus in the Haltdos demo](/img/apid/v9/demo/endpoints.png)
+
 ## Documentation corrections
 
 | Area | Earlier documentation | Updated guidance |
