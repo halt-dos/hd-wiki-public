@@ -8,7 +8,7 @@ Configure static DHCP IP-to-MAC address bindings for a network.
 
 ---
 
-The **MAC Binding** page manages static DHCP reservations for the selected network. A static binding guarantees that a specific device (identified by its MAC address) always receives the same IP address from the DHCP server, regardless of when it connects.
+The **MAC Binding** page manages static DHCP reservations for the selected network. A static binding guarantees that a specific device (identified by its MAC address) always receives the same IP address from the DHCP server, regardless of when it connects. This is the **manual** allocation mechanism of DHCP, alongside the automatic and dynamic allocation configured in [DHCP Settings](./dhcp_settings.md).
 
 This is useful for infrastructure devices such as servers, printers, cameras, and access points that require a predictable, fixed IP while still being managed through DHCP.
 

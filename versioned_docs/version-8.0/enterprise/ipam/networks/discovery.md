@@ -10,6 +10,8 @@ Scan and view all devices discovered within a network.
 
 The **Discovery** page provides a real-time view of all devices detected within the selected network. Administrators can trigger a manual scan, filter results by status, type, category, and vendor, and export the discovered device list.
 
+The scan also discovers virtual machines spun up on **Amazon (AWS)** within the network, so cloud workloads appear alongside on-premises devices.
+
 ### How to Use:
 
 ![discovery](/img/ipam/discovery.png)

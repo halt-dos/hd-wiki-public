@@ -10,6 +10,8 @@ Configure the DHCP server for a network.
 
 The **DHCP Settings** page allows administrators to enable and configure a DHCP server for the selected network. The DHCP server is deployed on a specified Haltdos instance and interface, serving IP addresses from the configured pool to devices in the network.
 
+The DHCP server also supports **DHCP relay**, so clients on remote subnets can be served through relay agents. It is protected against **DHCP storm attacks**, where a flood of DHCP requests tries to exhaust the address pool or overload the server.
+
 ### How to Use:
 
 ![DHCP Settings](/img/ipam/dhcp_settings.png)
@@ -110,3 +112,16 @@ Accepted values: IP range in format start-end
 
 Example: 172.16.0.10-172.16.0.100
 ```
+
+Addresses from this range are handed out using any of the three DHCP allocation mechanisms:
+
+- **Automatic** — The client is given a permanent IP address from the range.
+- **Dynamic** — The client leases an IP address for a limited time. The address returns to the range when the lease expires or the client releases it.
+- **Manual** — The administrator binds a fixed IP address to a client's MAC address. See [MAC Binding](./mac_binding.md).
+
+### Custom Options:
+
+Besides the standard options above, the DHCP server supports custom options. Define the option in `option-def`, then assign its value in `option-data`.
+
+Option codes **224–254** are reserved for site-specific use per [RFC 3942](https://www.rfc-editor.org/rfc/rfc3942).
+
