@@ -54,7 +54,8 @@
   "gslb_sidebar": [
     {
       "type": "category",
-      "label": "Global Server Load Balancer",
+      "label": "GSLB DOCS",
+      "className": "gslb-sidebar-heading",
       "collapsed": true,
       "link": {
         "type": "doc",
@@ -80,6 +81,84 @@
       "type": "doc",
       "id": "enterprise/ipam",
       "label": "IPAM"
+    }
+  ],
+  "apid_sidebar": [
+    {
+      "type": "category",
+      "label": "APID DOCS",
+      "className": "apid-sidebar-heading",
+      "collapsed": true,
+      "items": [
+        "enterprise/apid/review_summary",
+        {
+          "type": "doc",
+          "id": "enterprise/apid",
+          "label": "API Discovery & Security"
+        },
+        "enterprise/apid/getting_started",
+        {
+          "type": "category",
+          "label": "Endpoints",
+          "link": {
+            "type": "doc",
+            "id": "enterprise/apid/endpoints/endpoints"
+          },
+          "items": [
+            "enterprise/apid/endpoints/overview",
+            "enterprise/apid/endpoints/inventory",
+            "enterprise/apid/endpoints/vulnerabilities",
+            "enterprise/apid/endpoints/change_tracking",
+            "enterprise/apid/endpoints/rules",
+            "enterprise/apid/endpoints/agent",
+            "enterprise/apid/endpoints/settings"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "Collections",
+          "link": {
+            "type": "doc",
+            "id": "enterprise/apid/collections/collections"
+          },
+          "items": [
+            "enterprise/apid/collections/overview",
+            "enterprise/apid/collections/versions",
+            "enterprise/apid/collections/sbom",
+            "enterprise/apid/collections/findings",
+            "enterprise/apid/collections/rules",
+            "enterprise/apid/collections/settings"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "Discovery",
+          "items": [
+            "enterprise/apid/repositories",
+            "enterprise/apid/sensors",
+            "enterprise/apid/shadow_services"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "Monitor",
+          "items": [
+            "enterprise/apid/incidents",
+            "enterprise/apid/access_logs",
+            "enterprise/apid/suggestions",
+            "enterprise/apid/tasks"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "Integration",
+          "items": [
+            "enterprise/apid/source_control",
+            "enterprise/apid/integration",
+            "enterprise/apid/ai_providers"
+          ]
+        }
+      ]
     }
   ]
 }
